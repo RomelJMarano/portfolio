@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Romel J. Maraño – IT Specialist and Full-Stack Developer in Albay, Philippines. Technical support, troubleshooting, server maintenance, and web development." />
+    <title>Romel J. Maraño - IT Specialist &amp; Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style/index.css" />
+    <script>
+      try {
+        var t = localStorage.getItem("theme-3");
+        if (!t) t = "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) { document.documentElement.setAttribute("data-theme", "light"); }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="logo" href="#home">Romel Maraño</a>
+        <ul class="nav-menu">
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Toggle light and dark theme"></button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-text">
+          <p class="hero-role">IT Specialist &amp; Full-Stack Developer</p>
+          <h1>Romel J. Maraño</h1>
+          <p class="hero-summary">
+            I keep workstations, servers, and networks running at Fusion CX
+            Legazpi, and I build web systems for inventory and IT asset
+            tracking. Cum laude graduate in Information Systems.
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Get in touch</a>
+            <a href="#experience" class="btn btn-secondary">See experience</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="At a glance">
+          <dl>
+            <div><dt>Current role</dt><dd>IT Specialist, Fusion CX Legazpi</dd></div>
+            <div><dt>Focus</dt><dd>Technical support, servers, networks, web development</dd></div>
+            <div><dt>Education</dt><dd>BS Information Systems, Cum Laude</dd></div>
+            <div><dt>Location</dt><dd>Daraga, Albay</dd></div>
+          </dl>
+        </aside>
+      </section>
+
+      <section id="experience" class="section">
+        <h2 class="section-title">Experience</h2>
+        <article class="job">
+          <div class="job-meta">
+            <span class="job-date">Jan 2026 - Present</span>
+            <span class="badge">Current</span>
+          </div>
+          <div class="job-body">
+            <h3>IT Specialist</h3>
+            <p class="job-company">Fusion CX Legazpi, Embarcadero de Legazpi</p>
+            <ul>
+              <li>Provide technical support to end users, resolving hardware and software issues on workstations and peripherals</li>
+              <li>Troubleshoot and diagnose computer, application, and operating system problems to keep operations running</li>
+              <li>Perform server maintenance, including routine checks and updates to keep systems stable and available</li>
+              <li>Troubleshoot network connectivity issues and support day-to-day upkeep of the office network</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="job-meta"><span class="job-date">Oct 2025 - Dec 2025</span></div>
+          <div class="job-body">
+            <h3>IT Programmer / Web Developer</h3>
+            <p class="job-company">SunWest Incorporation, St. Domingo, Lidong, Albay</p>
+            <ul>
+              <li>Designed and developed an IT Asset Inventory Management System using web technologies</li>
+              <li>Built asset tracking features for hardware and equipment records</li>
+              <li>Automated asset data processes, reducing manual errors and improving data accuracy</li>
+              <li>Created custom reports and user interfaces to support auditing, budgeting, and compliance</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="job-meta"><span class="job-date">Feb 2025 - May 2025</span></div>
+          <div class="job-body">
+            <h3>Office Staff / Web Developer</h3>
+            <p class="job-company">Teacher Education Department, Bicol University Polangui Campus</p>
+            <ul>
+              <li>Managed administrative paperwork including syllabi, payroll, attendance records, and evaluation forms</li>
+              <li>Developed a web-based inventory management system to track Science Laboratory equipment</li>
+              <li>Worked with faculty to gather requirements, implement updates, and provide support</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <section id="skills" class="section">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skills-category">
+            <h3>IT support &amp; infrastructure</h3>
+            <ul class="chips">
+              <li>Technical Support</li><li>Hardware Troubleshooting</li><li>Software Troubleshooting</li><li>Server Maintenance</li><li>Network Troubleshooting</li><li>IT Asset Management</li>
+            </ul>
+          </div>
+          <div class="skills-category">
+            <h3>Web development</h3>
+            <ul class="chips">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>jQuery</li><li>Bootstrap</li><li>PHP</li><li>Laravel</li><li>MySQL</li><li>MongoDB</li><li>GitHub</li><li>Trello</li>
+            </ul>
+          </div>
+          <div class="skills-category">
+            <h3>Professional</h3>
+            <ul class="chips">
+              <li>Problem Solving</li><li>Analytical Thinking</li><li>Communication</li><li>Team Collaboration</li><li>Supply Chain Management</li><li>Adaptable</li><li>Quick Learner</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <h2 class="section-title">Education</h2>
+        <ul class="edu-list">
+          <li><span class="edu-year">2021 - 2025</span><div><h3>Bachelor of Science in Information Systems</h3><p>Bicol University Polangui (Cum Laude)</p></div></li>
+          <li><span class="edu-year">2019 - 2021</span><div><h3>Senior High School</h3><p>Anislag National High School</p></div></li>
+          <li><span class="edu-year">2015 - 2019</span><div><h3>Junior High School</h3><p>Anislag National High School</p></div></li>
+          <li><span class="edu-year">2009 - 2015</span><div><h3>Elementary Education</h3><p>Malobago Elementary School</p></div></li>
+        </ul>
+      </section>
+
+      <section id="contact" class="section">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="contact-intro">Open to new opportunities. Send a message or reach me directly.</p>
+            <dl>
+              <div><dt>Email</dt><dd><a href="mailto:mromel0624@gmail.com">mromel0624@gmail.com</a></dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+639630588661">0963-058-8661</a></dd></div>
+              <div><dt>Location</dt><dd>Daraga, Albay</dd></div>
+            </dl>
+          </div>
+          <form class="contact-form" onsubmit="handleSubmit(event)">
+            <div class="form-grid">
+              <div class="form-group"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required /></div>
+              <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required /></div>
+            </div>
+            <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" name="subject" required /></div>
+            <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
+            <button type="submit" class="btn btn-primary">Send message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><p>&copy; 2026 Romel J. Maraño</p></footer>
+
+    <div class="modal-overlay" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-content">
+        <h3 id="modalTitle">Opening your email app</h3>
+        <p>Your message is ready to send. If nothing opened, email me at mromel0624@gmail.com.</p>
+        <button class="btn btn-primary" type="button" onclick="closeModal()">Close</button>
+      </div>
+    </div>
+
+    <script src="script/index.js"></script>
+  </body>
+</html>
