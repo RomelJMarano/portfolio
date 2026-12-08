@@ -146,7 +146,10 @@
               <div><dt>Location</dt><dd>Daraga, Albay</dd></div>
             </dl>
           </div>
-          <form class="contact-form" onsubmit="handleSubmit(event)">
+          <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" onsubmit="handleSubmit(event)">
+            <input type="hidden" name="access_key" value="f6497dad-5380-454e-a2d7-3965934f0e99">
+            <input type="hidden" name="from_name" value="Portfolio Website">
+            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
             <div class="form-grid">
               <div class="form-group"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required /></div>
               <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required /></div>
