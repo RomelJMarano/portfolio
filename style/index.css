@@ -220,11 +220,5 @@ dd { font-weight: 500; }
   .progress { display: none; }
 }
 
-
-
-
-
-
-
-
-
+/* Download resume icon spacing */
+.btn-icon { vertical-align: -0.2em; margin-right: 0.5rem; }
