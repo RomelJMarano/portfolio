@@ -13,6 +13,8 @@
 .project:hover, .project:focus-within { border-color: var(--ink); box-shadow: 6px 6px 0 var(--accent); transform: translate(-3px, -3px); }
 .project:hover h3 { color: var(--accent); }
 
+.project + .project { margin-top: 24px; }
+
 @media (min-width: 801px) and (max-width: 940px) { .nav-menu { gap: 1rem; } }
 
 /* Projects and Certifications: separate, full-width divisions */
