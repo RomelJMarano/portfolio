@@ -1,7 +1,7 @@
 /* Load AFTER style/index.css */
-.project { position: relative; border: 1px solid var(--line); transition: transform .2s, box-shadow .2s, border-color .2s; }
+.project { display: grid; grid-template-columns: 1.4fr 1fr; align-items: center; position: relative; border: 1px solid var(--line); transition: transform .2s, box-shadow .2s, border-color .2s; }
 .project + .project { margin-top: 1.5rem; }
-.project-preview { aspect-ratio: 16 / 10; overflow: hidden; background: #111; border-bottom: 1px solid var(--line); }
+.project-preview { aspect-ratio: 16 / 10; overflow: hidden; background: #111; }
 /* The live site is drawn at 2x size, then shrunk to fit */
 .project-preview iframe { display: block; width: 200%; height: 200%; border: 0; transform: scale(.5); transform-origin: 0 0; pointer-events: none; }
 .project-body { padding: 1.25rem; }
@@ -14,3 +14,19 @@
 .project:hover h3 { color: var(--accent); }
 
 @media (min-width: 801px) and (max-width: 940px) { .nav-menu { gap: 1rem; } }
+
+/* Projects and Certifications: separate, full-width divisions */
+.showcase { margin-top: 6rem; border-top: 6px solid var(--accent); padding-top: 1.5rem; }
+.showcase h2 { font-size: 2.25rem; font-weight: 700; line-height: 1.2; }
+.showcase-sub { color: var(--muted); margin-bottom: 2rem; }
+.cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.5rem; }
+.cert { display: flex; flex-direction: column; border: 1px solid var(--line); }
+.cert-preview { aspect-ratio: 4 / 3; display: grid; place-items: center; overflow: hidden; padding: .75rem; color: var(--muted); border-bottom: 1px solid var(--line); }
+.cert-preview canvas { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.cert-preview iframe { width: 100%; height: 100%; border: 0; }
+.cert-preview { grid-template: minmax(0, 1fr) / minmax(0, 1fr); text-align: center; }
+.cert-body { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.25rem; }
+.cert-body h3 { font-size: 1.1rem; line-height: 1.35; }
+.cert-body .btn { margin-top: auto; }
+
+@media (max-width: 800px) { .project { grid-template-columns: 1fr; } }
