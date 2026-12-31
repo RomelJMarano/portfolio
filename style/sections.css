@@ -47,3 +47,10 @@
 .cert-body { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.25rem; }
 .cert-body h3 { font-size: 1.1rem; line-height: 1.35; }
 .cert-body .btn { margin-top: auto; }
+
+/* Smaller text and narrower side space, whole page */
+html { font-size: 92%; }
+main, .nav, .footer { max-width: 1200px; padding-left: 1rem; padding-right: 1rem; }
+.hero h1 { font-size: clamp(2.6rem, 8vw, 5.5rem); }
+.hero-summary { font-size: 1.1rem; }
+.showcase h2 { font-size: 1.85rem; }
