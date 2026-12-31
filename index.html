@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style/index.css" />
+    <link rel="stylesheet" href="style/sections.css" />
     <script>
       try {
         var t = localStorage.getItem("theme-3");
@@ -24,6 +25,8 @@
         <ul class="nav-menu">
           <li><a href="#experience">Experience</a></li>
           <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Certifications</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -127,6 +130,33 @@
             </ul>
           </div>
         </div>
+      </section>
+
+      <section id="projects" class="section">
+        <h2 class="section-title">Projects</h2>
+        <div>
+          <article class="project">
+            <div class="project-preview" aria-hidden="true">
+              <iframe src="https://itspecialistsystem.vercel.app/index.html" title="Inventory System preview" loading="lazy" tabindex="-1" scrolling="no" sandbox="allow-scripts allow-same-origin"></iframe>
+            </div>
+            <div class="project-body">
+              <h3><a class="project-link" href="https://itspecialistsystem.vercel.app/index.html">Inventory System for IT Specialist Onsite Team</a></h3>
+              <p>A web-based system for tracking the team's monitors and headsets, with a username and password sign-in for authorized IT personnel.</p>
+              <ul class="chips">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li><li>Vercel</li>
+              </ul>
+              <p class="project-open">Open the system</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="certifications" class="section">
+        <h2 class="section-title">Certifications</h2>
+        <ul class="edu-list">
+          <li><span class="edu-year">PDF</span><div><h3>Certificate 1</h3><p><a href="Certifications/cert1.pdf" target="_blank" rel="noopener">View certificate</a></p></div></li>
+          <li><span class="edu-year">PDF</span><div><h3>Certificate 2</h3><p><a href="Certifications/cert2.pdf" target="_blank" rel="noopener">View certificate</a></p></div></li>
+        </ul>
       </section>
 
       <section id="education" class="section">
